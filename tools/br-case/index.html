@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Blade Runner RPG — Case File</title>
+<meta name="description" content="A case board for the Blade Runner RPG: clue, suspect, location and lead cards with links, a Shift clock, and Heat and Cover for Replicant Rebellion.">
+<link rel="icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600&family=Open+Sans:wght@400;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="case.css">
+<script src="/tools/br-campaign.js"></script>
+<script type="module" src="app.js"></script>
+</head><body>
+<div id="site-nav">
+  <a class="snav-brand" href="/">Jonathan Pay</a>
+  <nav class="snav-links" aria-label="Site">
+    <a href="/tools/">All Tools</a>
+    <a href="/tools/br-sheets/">Sheets</a>
+    <a href="/tools/br-case/" aria-current="page">Case File</a>
+    <a href="https://jonathanpay.com/blog/">Blog</a>
+    <a href="https://jonathanpay.com/holistic-email-marketing/">HEM</a>
+    <a href="https://holisticemailacademy.com">HEA</a>
+  </nav>
+</div>
+<header class="top"><div><div class="issued">Case file · active</div><h1>Case File</h1><p class="sub">Cards, links, the Shift clock, and Heat and Cover for Replicant Rebellion.</p></div>
+<label class="field theme-pick"><span>Look</span><select id="theme" aria-label="Colour theme"><option value="amber">Amber</option><option value="cyan">Cyan</option></select></label></header>
+<div class="view"><aside class="side">
+<section class="card"><h2>Case</h2><label class="field"><span>Saved cases</span><select id="library" aria-label="Saved cases"></select></label><div class="row actions"><button class="btn primary" id="new">New case</button><button class="btn quiet" id="duplicate">Duplicate</button></div><label class="field actions"><span>Name</span><input type="text" id="case-name"></label><label class="field actions"><span>Rules</span><select id="case-ruleset"><option value="core">Core Rulebook</option><option value="rebellion">Replicant Rebellion</option></select></label><label class="field actions"><span>Summary</span><textarea id="case-summary" rows="3"></textarea></label><div class="row actions"><button class="mini" id="export">Export case</button><button class="mini" id="backup">Back up all</button><button class="mini" id="restore">Import cases</button><button class="mini" id="delete">Delete case</button></div><p class="status" id="save-status" role="status"></p></section>
+<section class="card"><h2>Shift clock</h2><p class="data" id="clock"></p><div id="clock-flags"></div><div class="row actions"><label class="check"><input type="checkbox" id="investigation" checked> Investigation</label><input type="text" id="shift-note" placeholder="What happened" aria-label="Shift note"></div><div class="row actions"><button class="btn primary" id="advance">Next Shift</button><button class="btn quiet" id="downtime">Downtime</button></div><div class="row actions"><label class="field"><span>Deadline (total Shift)</span><input type="number" id="deadline" min="0"></label><label class="field"><span>or days from now</span><input type="number" id="deadline-days" min="1"></label><button class="mini" id="set-deadline-days">Set</button></div></section>
+<section class="card" id="rebel" hidden><h2>Heat and Cover</h2><div class="heat-meter" id="heat" role="group" aria-label="Heat"></div><p class="note" id="heat-info"></p><select id="crimes" aria-label="Raise Heat"></select><label class="field actions"><span>Cover Status</span><select id="cover"></select></label><button class="mini actions" id="cover-degrade">Degrade one step</button><p class="note" id="cover-info"></p><p class="note">Heat falls one step each Shift.</p></section>
+<section class="card"><h2>Log</h2><ol id="log"></ol></section>
+<section class="card" id="campaign"><h2>The campaign</h2><label class="field"><span>Add to the board</span><select id="campaign-pick" aria-label="Campaign entries"></select></label><div class="row actions"><button class="btn quiet" id="campaign-add">Add card</button><button class="btn primary" id="campaign-share">Share this case</button></div><div class="row actions"><button class="mini" id="campaign-backup">Back up campaign</button></div><p class="note">Characters, NPCs, locations, clues and Voight-Kampff tests from the other tools become cards that stay linked. Everything stays in this browser.</p></section>
+<section class="card"><h2>At the table</h2><div class="row"><button class="btn primary" id="print">Print summary</button><button class="btn quiet" id="summary">Case summary</button></div></section>
+<section class="card"><h2>Data file</h2><p class="small" id="data-status"></p><div class="row actions"><button class="btn" id="import-data">Import data</button><button class="btn quiet" id="clear-data">Remove</button></div><details><summary>About the data file</summary><div class="stack actions"><button class="btn quiet" id="template">Download template</button></div><p class="note">Your own Heat effects, crime table and Cover notes, copied from your books into a JSON file in format br-case-data/1. It stays in this browser and the tool works without it.</p></details></section>
+</aside><main class="main" aria-label="Case board">
+<div class="board-wrap"><div class="board-bar"><select id="new-type" aria-label="New card type"></select><button class="btn" id="add-card">Add card</button><button class="btn quiet" id="tidy">Tidy</button><label class="field"><span>Link kind</span><select id="rel"></select></label><span class="small muted" id="board-status"></span></div><div class="board" id="board" tabindex="0" aria-label="Case board, scrollable"></div></div>
+<section class="card"><h2>Links</h2><div id="link-list"></div></section>
+<pre id="print-summary"></pre>
+</main></div>
+<footer class="notice"><p>An unofficial fan tool for the <i>Blade Runner</i> roleplaying game. Not affiliated with or endorsed by Free League Publishing or the rights holders. The page holds layout and arithmetic only; any book lists are your own imported file. Your entries stay in your browser.</p></footer>
+<input type="file" id="file" accept=".json,application/json" hidden>
+<dialog id="confirm"><form method="dialog"><h2>Delete this case?</h2><p>This removes the case from this browser. Export it first if you want a copy.</p><div class="row"><button class="btn quiet" value="cancel">Keep case</button><button class="btn" value="delete">Delete case</button></div></form></dialog>
+<dialog id="summary-dialog"><pre id="summary-text"></pre><form method="dialog" class="row"><button class="btn quiet" type="button" id="summary-download">Download .txt</button><button class="btn">Close</button></form></dialog>
+<script>
+(function(){var s=document.getElementById('theme');try{var t=localStorage.getItem('br-theme');if(t==='cyan'||t==='amber'){document.documentElement.dataset.theme=t;s.value=t}}catch(e){}
+s.addEventListener('change',function(){document.documentElement.dataset.theme=s.value;try{localStorage.setItem('br-theme',s.value)}catch(e){}});
+var c=document.getElementById('cover');['Secure','Marked','Flagged','Compromised','Redacted'].forEach(function(x){var o=document.createElement('option');o.value=o.textContent=x;c.appendChild(o)});c.firstChild&&c.firstChild.nodeType===3&&c.removeChild(c.firstChild)})();
+</script>
+</body></html>
