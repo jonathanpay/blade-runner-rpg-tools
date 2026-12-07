@@ -1,0 +1,1244 @@
+{
+ "sheets": {
+  "format": "br-sheets-tables/1",
+  "name": "",
+  "tables": {
+   "archetype.core.human": {
+    "dice": "D12",
+    "rows": [
+     {
+      "lo": 1,
+      "hi": 1,
+      "n": ""
+     },
+     {
+      "lo": 2,
+      "hi": 2,
+      "n": ""
+     },
+     {
+      "lo": 3,
+      "hi": 3,
+      "n": ""
+     },
+     {
+      "lo": 4,
+      "hi": 4,
+      "n": ""
+     },
+     {
+      "lo": 5,
+      "hi": 5,
+      "n": ""
+     },
+     {
+      "lo": 6,
+      "hi": 6,
+      "n": ""
+     },
+     {
+      "lo": 7,
+      "hi": 7,
+      "n": ""
+     },
+     {
+      "lo": 8,
+      "hi": 8,
+      "n": ""
+     },
+     {
+      "lo": 9,
+      "hi": 9,
+      "n": ""
+     },
+     {
+      "lo": 10,
+      "hi": 10,
+      "n": ""
+     },
+     {
+      "lo": 11,
+      "hi": 11,
+      "n": ""
+     },
+     {
+      "lo": 12,
+      "hi": 12,
+      "n": ""
+     }
+    ]
+   },
+   "archetype.core.replicant": {
+    "dice": "D12",
+    "rows": [
+     {
+      "lo": 1,
+      "hi": 1,
+      "n": ""
+     },
+     {
+      "lo": 2,
+      "hi": 2,
+      "n": ""
+     },
+     {
+      "lo": 3,
+      "hi": 3,
+      "n": ""
+     },
+     {
+      "lo": 4,
+      "hi": 4,
+      "n": ""
+     },
+     {
+      "lo": 5,
+      "hi": 5,
+      "n": ""
+     },
+     {
+      "lo": 6,
+      "hi": 6,
+      "n": ""
+     },
+     {
+      "lo": 7,
+      "hi": 7,
+      "n": ""
+     },
+     {
+      "lo": 8,
+      "hi": 8,
+      "n": ""
+     },
+     {
+      "lo": 9,
+      "hi": 9,
+      "n": ""
+     },
+     {
+      "lo": 10,
+      "hi": 10,
+      "n": ""
+     },
+     {
+      "lo": 11,
+      "hi": 11,
+      "n": ""
+     },
+     {
+      "lo": 12,
+      "hi": 12,
+      "n": ""
+     }
+    ]
+   },
+   "archetype.rebellion.human": {
+    "dice": "D10",
+    "rows": [
+     {
+      "lo": 1,
+      "hi": 1,
+      "n": ""
+     },
+     {
+      "lo": 2,
+      "hi": 2,
+      "n": ""
+     },
+     {
+      "lo": 3,
+      "hi": 3,
+      "n": ""
+     },
+     {
+      "lo": 4,
+      "hi": 4,
+      "n": ""
+     },
+     {
+      "lo": 5,
+      "hi": 5,
+      "n": ""
+     },
+     {
+      "lo": 6,
+      "hi": 6,
+      "n": ""
+     },
+     {
+      "lo": 7,
+      "hi": 7,
+      "n": ""
+     },
+     {
+      "lo": 8,
+      "hi": 8,
+      "n": ""
+     },
+     {
+      "lo": 9,
+      "hi": 9,
+      "n": ""
+     },
+     {
+      "lo": 10,
+      "hi": 10,
+      "n": ""
+     }
+    ]
+   },
+   "archetype.rebellion.replicant": {
+    "dice": "D10",
+    "rows": [
+     {
+      "lo": 1,
+      "hi": 1,
+      "n": ""
+     },
+     {
+      "lo": 2,
+      "hi": 2,
+      "n": ""
+     },
+     {
+      "lo": 3,
+      "hi": 3,
+      "n": ""
+     },
+     {
+      "lo": 4,
+      "hi": 4,
+      "n": ""
+     },
+     {
+      "lo": 5,
+      "hi": 5,
+      "n": ""
+     },
+     {
+      "lo": 6,
+      "hi": 6,
+      "n": ""
+     },
+     {
+      "lo": 7,
+      "hi": 7,
+      "n": ""
+     },
+     {
+      "lo": 8,
+      "hi": 8,
+      "n": ""
+     },
+     {
+      "lo": 9,
+      "hi": 9,
+      "n": ""
+     },
+     {
+      "lo": 10,
+      "hi": 10,
+      "n": ""
+     }
+    ]
+   }
+  },
+  "archetypes": {
+   "core": {},
+   "rebellion": {}
+  }
+ },
+ "case": {
+  "format": "br-case-data/1",
+  "name": "",
+  "heat": [
+   {
+    "level": 1,
+    "activity": "",
+    "effect": ""
+   },
+   {
+    "level": 2,
+    "activity": "",
+    "effect": ""
+   },
+   {
+    "level": 3,
+    "activity": "",
+    "effect": ""
+   },
+   {
+    "level": 4,
+    "activity": "",
+    "effect": ""
+   },
+   {
+    "level": 5,
+    "activity": "",
+    "effect": ""
+   },
+   {
+    "level": 6,
+    "activity": "",
+    "effect": ""
+   }
+  ],
+  "heatIncrease": [
+   {
+    "increase": "",
+    "crimes": ""
+   }
+  ],
+  "coverStatus": [
+   {
+    "status": "Secure",
+    "description": ""
+   },
+   {
+    "status": "Marked",
+    "description": ""
+   },
+   {
+    "status": "Flagged",
+    "description": ""
+   },
+   {
+    "status": "Compromised",
+    "description": ""
+   },
+   {
+    "status": "Redacted",
+    "description": ""
+   }
+  ]
+ },
+ "vk": {
+  "format": "br-vk-data/1",
+  "name": "",
+  "questions": [
+   ""
+  ],
+  "outcomes": {
+   "identified": "",
+   "inconclusive": "",
+   "pass": "",
+   "warning": "",
+   "recalibration": "",
+   "flagged": ""
+  }
+ },
+ "screen": {
+  "format": "br-screen-data/1",
+  "name": "",
+  "tables": {
+   "rebellion.activation": {
+    "title": "",
+    "group": "",
+    "dice": "D10",
+    "rows": [
+     {
+      "lo": 1,
+      "hi": 1,
+      "n": ""
+     },
+     {
+      "lo": 2,
+      "hi": 2,
+      "n": ""
+     },
+     {
+      "lo": 3,
+      "hi": 3,
+      "n": ""
+     },
+     {
+      "lo": 4,
+      "hi": 4,
+      "n": ""
+     },
+     {
+      "lo": 5,
+      "hi": 5,
+      "n": ""
+     },
+     {
+      "lo": 6,
+      "hi": 6,
+      "n": ""
+     },
+     {
+      "lo": 7,
+      "hi": 7,
+      "n": ""
+     },
+     {
+      "lo": 8,
+      "hi": 8,
+      "n": ""
+     },
+     {
+      "lo": 9,
+      "hi": 9,
+      "n": ""
+     },
+     {
+      "lo": 10,
+      "hi": 10,
+      "n": ""
+     }
+    ]
+   },
+   "rebellion.opEvent": {
+    "title": "",
+    "group": "",
+    "dice": "D6",
+    "rows": [
+     {
+      "lo": 1,
+      "hi": 1,
+      "n": ""
+     },
+     {
+      "lo": 2,
+      "hi": 2,
+      "n": ""
+     },
+     {
+      "lo": 3,
+      "hi": 3,
+      "n": ""
+     },
+     {
+      "lo": 4,
+      "hi": 4,
+      "n": ""
+     },
+     {
+      "lo": 5,
+      "hi": 5,
+      "n": ""
+     },
+     {
+      "lo": 6,
+      "hi": 6,
+      "n": ""
+     }
+    ]
+   },
+   "rebellion.coverEvent": {
+    "title": "",
+    "group": "",
+    "dice": "D8",
+    "rows": [
+     {
+      "lo": 1,
+      "hi": 1,
+      "n": ""
+     },
+     {
+      "lo": 2,
+      "hi": 2,
+      "n": ""
+     },
+     {
+      "lo": 3,
+      "hi": 3,
+      "n": ""
+     },
+     {
+      "lo": 4,
+      "hi": 4,
+      "n": ""
+     },
+     {
+      "lo": 5,
+      "hi": 5,
+      "n": ""
+     },
+     {
+      "lo": 6,
+      "hi": 6,
+      "n": ""
+     },
+     {
+      "lo": 7,
+      "hi": 7,
+      "n": ""
+     },
+     {
+      "lo": 8,
+      "hi": 8,
+      "n": ""
+     }
+    ]
+   },
+   "rebellion.downtime.home": {
+    "title": "",
+    "group": "",
+    "dice": "D10",
+    "rows": [
+     {
+      "lo": 1,
+      "hi": 1,
+      "n": ""
+     },
+     {
+      "lo": 2,
+      "hi": 2,
+      "n": ""
+     },
+     {
+      "lo": 3,
+      "hi": 3,
+      "n": ""
+     },
+     {
+      "lo": 4,
+      "hi": 4,
+      "n": ""
+     },
+     {
+      "lo": 5,
+      "hi": 5,
+      "n": ""
+     },
+     {
+      "lo": 6,
+      "hi": 6,
+      "n": ""
+     },
+     {
+      "lo": 7,
+      "hi": 7,
+      "n": ""
+     },
+     {
+      "lo": 8,
+      "hi": 8,
+      "n": ""
+     },
+     {
+      "lo": 9,
+      "hi": 9,
+      "n": ""
+     },
+     {
+      "lo": 10,
+      "hi": 10,
+      "n": ""
+     }
+    ]
+   },
+   "rebellion.downtime.street": {
+    "title": "",
+    "group": "",
+    "dice": "D10",
+    "rows": [
+     {
+      "lo": 1,
+      "hi": 1,
+      "n": ""
+     },
+     {
+      "lo": 2,
+      "hi": 2,
+      "n": ""
+     },
+     {
+      "lo": 3,
+      "hi": 3,
+      "n": ""
+     },
+     {
+      "lo": 4,
+      "hi": 4,
+      "n": ""
+     },
+     {
+      "lo": 5,
+      "hi": 5,
+      "n": ""
+     },
+     {
+      "lo": 6,
+      "hi": 6,
+      "n": ""
+     },
+     {
+      "lo": 7,
+      "hi": 7,
+      "n": ""
+     },
+     {
+      "lo": 8,
+      "hi": 8,
+      "n": ""
+     },
+     {
+      "lo": 9,
+      "hi": 9,
+      "n": ""
+     },
+     {
+      "lo": 10,
+      "hi": 10,
+      "n": ""
+     }
+    ]
+   },
+   "rebellion.theme": {
+    "title": "",
+    "group": "",
+    "dice": "D6",
+    "rows": [
+     {
+      "lo": 1,
+      "hi": 1,
+      "n": "",
+      "then": "rebellion.hook.cause"
+     },
+     {
+      "lo": 2,
+      "hi": 2,
+      "n": "",
+      "then": "rebellion.hook.inside"
+     },
+     {
+      "lo": 3,
+      "hi": 3,
+      "n": "",
+      "then": "rebellion.hook.moral"
+     },
+     {
+      "lo": 4,
+      "hi": 4,
+      "n": "",
+      "then": "rebellion.hook.political"
+     },
+     {
+      "lo": 5,
+      "hi": 6,
+      "n": "",
+      "again": 2
+     }
+    ]
+   },
+   "rebellion.hook.cause": {
+    "title": "",
+    "group": "",
+    "dice": "D8",
+    "rows": [
+     {
+      "lo": 1,
+      "hi": 1,
+      "n": ""
+     },
+     {
+      "lo": 2,
+      "hi": 2,
+      "n": ""
+     },
+     {
+      "lo": 3,
+      "hi": 3,
+      "n": ""
+     },
+     {
+      "lo": 4,
+      "hi": 4,
+      "n": ""
+     },
+     {
+      "lo": 5,
+      "hi": 5,
+      "n": ""
+     },
+     {
+      "lo": 6,
+      "hi": 6,
+      "n": ""
+     },
+     {
+      "lo": 7,
+      "hi": 7,
+      "n": ""
+     },
+     {
+      "lo": 8,
+      "hi": 8,
+      "n": ""
+     }
+    ]
+   },
+   "rebellion.hook.inside": {
+    "title": "",
+    "group": "",
+    "dice": "D8",
+    "rows": [
+     {
+      "lo": 1,
+      "hi": 1,
+      "n": ""
+     },
+     {
+      "lo": 2,
+      "hi": 2,
+      "n": ""
+     },
+     {
+      "lo": 3,
+      "hi": 3,
+      "n": ""
+     },
+     {
+      "lo": 4,
+      "hi": 4,
+      "n": ""
+     },
+     {
+      "lo": 5,
+      "hi": 5,
+      "n": ""
+     },
+     {
+      "lo": 6,
+      "hi": 6,
+      "n": ""
+     },
+     {
+      "lo": 7,
+      "hi": 7,
+      "n": ""
+     },
+     {
+      "lo": 8,
+      "hi": 8,
+      "n": ""
+     }
+    ]
+   },
+   "rebellion.hook.moral": {
+    "title": "",
+    "group": "",
+    "dice": "D8",
+    "rows": [
+     {
+      "lo": 1,
+      "hi": 1,
+      "n": ""
+     },
+     {
+      "lo": 2,
+      "hi": 2,
+      "n": ""
+     },
+     {
+      "lo": 3,
+      "hi": 3,
+      "n": ""
+     },
+     {
+      "lo": 4,
+      "hi": 4,
+      "n": ""
+     },
+     {
+      "lo": 5,
+      "hi": 5,
+      "n": ""
+     },
+     {
+      "lo": 6,
+      "hi": 6,
+      "n": ""
+     },
+     {
+      "lo": 7,
+      "hi": 7,
+      "n": ""
+     },
+     {
+      "lo": 8,
+      "hi": 8,
+      "n": ""
+     }
+    ]
+   },
+   "rebellion.hook.political": {
+    "title": "",
+    "group": "",
+    "dice": "D8",
+    "rows": [
+     {
+      "lo": 1,
+      "hi": 1,
+      "n": ""
+     },
+     {
+      "lo": 2,
+      "hi": 2,
+      "n": ""
+     },
+     {
+      "lo": 3,
+      "hi": 3,
+      "n": ""
+     },
+     {
+      "lo": 4,
+      "hi": 4,
+      "n": ""
+     },
+     {
+      "lo": 5,
+      "hi": 5,
+      "n": ""
+     },
+     {
+      "lo": 6,
+      "hi": 6,
+      "n": ""
+     },
+     {
+      "lo": 7,
+      "hi": 7,
+      "n": ""
+     },
+     {
+      "lo": 8,
+      "hi": 8,
+      "n": ""
+     }
+    ]
+   },
+   "core.caseTheme": {
+    "title": "",
+    "group": "",
+    "dice": "D10",
+    "rows": [
+     {
+      "lo": 1,
+      "hi": 4,
+      "n": "",
+      "then": "core.assignment.replicant"
+     },
+     {
+      "lo": 5,
+      "hi": 6,
+      "n": "",
+      "then": "core.assignment.corporate"
+     },
+     {
+      "lo": 7,
+      "hi": 7,
+      "n": "",
+      "then": "core.assignment.organised"
+     },
+     {
+      "lo": 8,
+      "hi": 8,
+      "n": "",
+      "then": "core.assignment.political"
+     },
+     {
+      "lo": 9,
+      "hi": 9,
+      "n": "",
+      "then": "core.assignment.un"
+     },
+     {
+      "lo": 10,
+      "hi": 10,
+      "n": "",
+      "then": "core.assignment.monitored"
+     }
+    ]
+   },
+   "core.assignment.replicant": {
+    "title": "",
+    "group": "",
+    "dice": "D10",
+    "rows": [
+     {
+      "lo": 1,
+      "hi": 1,
+      "n": ""
+     },
+     {
+      "lo": 2,
+      "hi": 2,
+      "n": ""
+     },
+     {
+      "lo": 3,
+      "hi": 3,
+      "n": ""
+     },
+     {
+      "lo": 4,
+      "hi": 4,
+      "n": ""
+     },
+     {
+      "lo": 5,
+      "hi": 5,
+      "n": ""
+     },
+     {
+      "lo": 6,
+      "hi": 6,
+      "n": ""
+     },
+     {
+      "lo": 7,
+      "hi": 7,
+      "n": ""
+     },
+     {
+      "lo": 8,
+      "hi": 8,
+      "n": ""
+     },
+     {
+      "lo": 9,
+      "hi": 9,
+      "n": ""
+     },
+     {
+      "lo": 10,
+      "hi": 10,
+      "n": ""
+     }
+    ]
+   },
+   "core.assignment.corporate": {
+    "title": "",
+    "group": "",
+    "dice": "D8",
+    "rows": [
+     {
+      "lo": 1,
+      "hi": 1,
+      "n": ""
+     },
+     {
+      "lo": 2,
+      "hi": 2,
+      "n": ""
+     },
+     {
+      "lo": 3,
+      "hi": 3,
+      "n": ""
+     },
+     {
+      "lo": 4,
+      "hi": 4,
+      "n": ""
+     },
+     {
+      "lo": 5,
+      "hi": 5,
+      "n": ""
+     },
+     {
+      "lo": 6,
+      "hi": 6,
+      "n": ""
+     },
+     {
+      "lo": 7,
+      "hi": 7,
+      "n": ""
+     },
+     {
+      "lo": 8,
+      "hi": 8,
+      "n": ""
+     }
+    ]
+   },
+   "core.assignment.organised": {
+    "title": "",
+    "group": "",
+    "dice": "D6",
+    "rows": [
+     {
+      "lo": 1,
+      "hi": 1,
+      "n": ""
+     },
+     {
+      "lo": 2,
+      "hi": 2,
+      "n": ""
+     },
+     {
+      "lo": 3,
+      "hi": 3,
+      "n": ""
+     },
+     {
+      "lo": 4,
+      "hi": 4,
+      "n": ""
+     },
+     {
+      "lo": 5,
+      "hi": 5,
+      "n": ""
+     },
+     {
+      "lo": 6,
+      "hi": 6,
+      "n": ""
+     }
+    ]
+   },
+   "core.assignment.political": {
+    "title": "",
+    "group": "",
+    "dice": "D6",
+    "rows": [
+     {
+      "lo": 1,
+      "hi": 1,
+      "n": ""
+     },
+     {
+      "lo": 2,
+      "hi": 2,
+      "n": ""
+     },
+     {
+      "lo": 3,
+      "hi": 3,
+      "n": ""
+     },
+     {
+      "lo": 4,
+      "hi": 4,
+      "n": ""
+     },
+     {
+      "lo": 5,
+      "hi": 5,
+      "n": ""
+     },
+     {
+      "lo": 6,
+      "hi": 6,
+      "n": ""
+     }
+    ]
+   },
+   "core.assignment.un": {
+    "title": "",
+    "group": "",
+    "dice": "D6",
+    "rows": [
+     {
+      "lo": 1,
+      "hi": 1,
+      "n": ""
+     },
+     {
+      "lo": 2,
+      "hi": 2,
+      "n": ""
+     },
+     {
+      "lo": 3,
+      "hi": 3,
+      "n": ""
+     },
+     {
+      "lo": 4,
+      "hi": 4,
+      "n": ""
+     },
+     {
+      "lo": 5,
+      "hi": 5,
+      "n": ""
+     },
+     {
+      "lo": 6,
+      "hi": 6,
+      "n": ""
+     }
+    ]
+   },
+   "core.assignment.monitored": {
+    "title": "",
+    "group": "",
+    "dice": "D6",
+    "rows": [
+     {
+      "lo": 1,
+      "hi": 1,
+      "n": ""
+     },
+     {
+      "lo": 2,
+      "hi": 2,
+      "n": ""
+     },
+     {
+      "lo": 3,
+      "hi": 3,
+      "n": ""
+     },
+     {
+      "lo": 4,
+      "hi": 4,
+      "n": ""
+     },
+     {
+      "lo": 5,
+      "hi": 5,
+      "n": ""
+     },
+     {
+      "lo": 6,
+      "hi": 6,
+      "n": ""
+     }
+    ]
+   },
+   "core.sector": {
+    "title": "",
+    "group": "",
+    "dice": "D8",
+    "rows": [
+     {
+      "lo": 1,
+      "hi": 1,
+      "n": ""
+     },
+     {
+      "lo": 2,
+      "hi": 2,
+      "n": ""
+     },
+     {
+      "lo": 3,
+      "hi": 3,
+      "n": ""
+     },
+     {
+      "lo": 4,
+      "hi": 5,
+      "n": ""
+     },
+     {
+      "lo": 6,
+      "hi": 6,
+      "n": ""
+     },
+     {
+      "lo": 7,
+      "hi": 7,
+      "n": ""
+     },
+     {
+      "lo": 8,
+      "hi": 8,
+      "n": ""
+     }
+    ]
+   },
+   "core.downtime.home": {
+    "title": "",
+    "group": "",
+    "dice": "D8",
+    "rows": [
+     {
+      "lo": 1,
+      "hi": 2,
+      "n": ""
+     },
+     {
+      "lo": 3,
+      "hi": 3,
+      "n": ""
+     },
+     {
+      "lo": 4,
+      "hi": 4,
+      "n": ""
+     },
+     {
+      "lo": 5,
+      "hi": 5,
+      "n": ""
+     },
+     {
+      "lo": 6,
+      "hi": 6,
+      "n": ""
+     },
+     {
+      "lo": 7,
+      "hi": 7,
+      "n": ""
+     },
+     {
+      "lo": 8,
+      "hi": 8,
+      "n": ""
+     }
+    ]
+   },
+   "core.downtime.street": {
+    "title": "",
+    "group": "",
+    "dice": "D8",
+    "rows": [
+     {
+      "lo": 1,
+      "hi": 2,
+      "n": ""
+     },
+     {
+      "lo": 3,
+      "hi": 3,
+      "n": ""
+     },
+     {
+      "lo": 4,
+      "hi": 4,
+      "n": ""
+     },
+     {
+      "lo": 5,
+      "hi": 5,
+      "n": ""
+     },
+     {
+      "lo": 6,
+      "hi": 6,
+      "n": ""
+     },
+     {
+      "lo": 7,
+      "hi": 7,
+      "n": ""
+     },
+     {
+      "lo": 8,
+      "hi": 8,
+      "n": ""
+     }
+    ]
+   }
+  },
+  "reference": [
+   {
+    "title": "",
+    "text": ""
+   }
+  ]
+ }
+}

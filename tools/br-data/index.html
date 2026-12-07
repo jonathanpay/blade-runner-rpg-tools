@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Blade Runner RPG — Table data</title>
+<meta name="description" content="How to fill in a JSON template with the tables from your own Blade Runner RPG books, and load it into the Sheets, Case File, Voight-Kampff and Table Screen tools.">
+<link rel="icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{--ground:#0b0c0d;--sheet:#121415;--line:#d9a24a;--line-soft:rgba(217,162,74,.34);--line-faint:rgba(217,162,74,.12);--ink:#e8e2d4;--muted:#9a927f;--accent:#f0b650;--accent-soft:rgba(240,182,80,.15);color-scheme:dark;
+--font-display:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;--font-body:system-ui,-apple-system,"Segoe UI",sans-serif;--font-data:"IBM Plex Mono",ui-monospace,Menlo,monospace}
+:root[data-theme="cyan"]{--line:#5fc4d6;--line-soft:rgba(95,196,214,.34);--line-faint:rgba(95,196,214,.12);--accent:#7fdcec;--accent-soft:rgba(127,220,236,.14);--ink:#dfe8ea;--muted:#8aa0a5}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ground);color:var(--ink);font-family:var(--font-body);font-size:1rem;line-height:1.6}
+#site-nav{position:fixed;top:0;left:0;right:0;height:32px;padding:0 16px;background:#2c3e50;display:flex;align-items:center;justify-content:space-between;gap:16px;z-index:40;font:12px/1 "Open Sans",system-ui,sans-serif}
+.snav-brand{font-weight:700;color:#dfb81f;text-decoration:none;white-space:nowrap}.snav-links{display:flex;gap:16px;overflow-x:auto;scrollbar-width:none}.snav-links a{color:rgba(255,255,255,.7);text-decoration:none;white-space:nowrap}.snav-links a:hover{color:#fff}
+main{max-width:44rem;margin:0 auto;padding:4rem 1.25rem 4rem}
+h1,h2,h3{font-family:var(--font-display);text-transform:uppercase;letter-spacing:.04em;font-weight:400}
+h1{font-size:2rem;line-height:1.15;margin:0 0 .25rem;color:var(--line)}
+.dek{font-size:1.1rem;color:var(--muted);margin:0 0 2rem}
+h2{font-size:1.3rem;margin:2.5rem 0 .75rem;padding-bottom:.3rem;border-bottom:1px solid var(--line-soft);color:var(--line)}
+h3{font-size:1rem;margin:1.5rem 0 .5rem}
+a{color:var(--accent)}
+code{font-family:var(--font-data);font-size:.92em;background:var(--accent-soft);padding:.1em .3em;border-radius:3px}
+pre{background:var(--sheet);border:1px solid var(--line-faint);border-radius:4px;padding:.9rem 1rem;overflow-x:auto}pre code{background:none;padding:0;font-size:.82rem;line-height:1.5}
+table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.95rem}th,td{text-align:left;padding:.45rem .6rem;border-bottom:1px solid var(--line-faint);vertical-align:top}th{font:.78rem var(--font-data);text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--line-soft)}
+.note{border-left:3px solid var(--accent);padding:.1rem 1rem;background:var(--accent-soft)}
+footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line-soft);color:var(--muted);font-size:.85rem}
+</style>
+</head><body>
+<div id="site-nav">
+  <a class="snav-brand" href="/">Jonathan Pay</a>
+  <nav class="snav-links" aria-label="Site">
+    <a href="/tools/">All Tools</a>
+    <a href="/tools/br-sheets/">Sheets</a>
+    <a href="/tools/br-case/">Case File</a>
+    <a href="/tools/br-vk/">Voight-Kampff</a>
+    <a href="/tools/br-screen/">Table Screen</a>
+    <a href="/tools/br-data/" aria-current="page">Data</a>
+  </nav>
+</div>
+<main>
+<h1>Table data</h1>
+<p class="dek">The Blade Runner tools do the arithmetic and the dice. The words, such as archetype lists, event tables and Heat effects, are yours to supply from your own books.</p>
+
+<h2>Why a data file</h2>
+<p>The tools are unofficial and carry no text from the books. Where a tool can roll on a table, it needs the table’s contents from you. You fill in a JSON file once, import it in the tool, and it is kept in this browser only. Nothing is uploaded, and every tool still works without one: you just type instead of rolling.</p>
+
+<h2>The four files</h2>
+<table>
+<thead><tr><th>Format</th><th>Tool</th><th>What it holds</th></tr></thead>
+<tbody>
+<tr><td><code>br-sheets-tables/1</code></td><td><a href="/tools/br-sheets/">Sheets</a></td><td>Archetype tables (which archetype a roll gives) and, for each archetype, its key attribute, key skills, Chinyen die and the specialty, appearance and name lists.</td></tr>
+<tr><td><code>br-case-data/1</code></td><td><a href="/tools/br-case/">Case File</a></td><td>What each Heat level does, the crime table that raises Heat, and what each Cover Status means.</td></tr>
+<tr><td><code>br-vk-data/1</code></td><td><a href="/tools/br-vk/">Voight-Kampff</a></td><td>A list of test questions, and wording for each outcome.</td></tr>
+<tr><td><code>br-screen-data/1</code></td><td><a href="/tools/br-screen/">Table Screen</a></td><td>Generator tables (case theme and assignment, Downtime, Operation and Cover events), plus your own quick-reference notes.</td></tr>
+</tbody></table>
+
+<h2>The template</h2>
+<p><a href="br-data-template.json" download>br-data-template.json</a> holds a blank skeleton for each format, in one file with a section per tool: <code>sheets</code>, <code>case</code>, <code>vk</code> and <code>screen</code>. The dice and roll ranges are already there; every piece of text is empty.</p>
+<div class="note"><p>To use a section, copy it into its own <code>.json</code> file, so that the file starts with <code>{ "format": "br-screen-data/1", … }</code>, and import that file in the tool. Each tool also has a <em>Download template</em> button that makes a single, importable file with a worked example.</p></div>
+
+<h2>How the tables work</h2>
+<p>A table has a die (<code>"dice": "D10"</code>) and rows. Each row covers a range of the die and carries your text:</p>
+<pre><code>"core.caseTheme": {
+  "title": "Case theme",
+  "group": "Core",
+  "dice": "D10",
+  "rows": [
+    { "lo": 1, "hi": 4, "n": "…your text…", "then": "core.assignment.a" },
+    { "lo": 5, "hi": 10, "n": "…your text…" }
+  ]
+}</code></pre>
+<ul>
+<li><code>lo</code> and <code>hi</code> are the numbers on the die the row covers. Together the rows should cover every number once. The Table Screen tells you if they don’t.</li>
+<li><code>then</code> names another table to roll on straight after, such as a theme leading to an assignment. <code>again</code> (a number) rolls the same table that many more times, for a “roll twice” row.</li>
+<li>Names, ids and dice are plain text. Keep ids to letters, digits, dots and hyphens.</li>
+</ul>
+
+<h2>Where it goes</h2>
+<p>In each tool, open <em>Data file</em> or <em>Tables file</em> and choose <em>Import</em>. The file is checked, trimmed to safe sizes, and kept in your browser’s local storage under the tool’s own key. <em>Remove</em> deletes it. Back up your file somewhere private: clearing site data in the browser removes it.</p>
+<p class="note"><strong>Please keep your file to yourself.</strong> It holds text from a book you own. Don’t put it in a public repository or share it.</p>
+
+<footer>An unofficial fan tool for the <i>Blade Runner</i> roleplaying game. Not affiliated with or endorsed by Free League Publishing or the rights holders.</footer>
+</main>
+<script>
+(function(){try{var t=localStorage.getItem('br-theme');if(t==='cyan'||t==='amber')document.documentElement.dataset.theme=t}catch(e){}})();
+</script>
+</body></html>

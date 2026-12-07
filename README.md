@@ -2,19 +2,19 @@
 
 Browser-based prep and play tools for the *Blade Runner* tabletop RPG. Unofficial and unaffiliated — bring your own book. Everything runs in the browser, and what you save stays in it.
 
-Planned for publication at https://jonathanpay.com/tools/ under the Tabletop Tools heading. This repository is the source; the site vendors a tagged release into its own `tools/` at build time, as it does for `jonathanpay/coriolis-tools`.
+Published at https://jonathanpay.com/tools/ under the Tabletop Tools heading. This repository is the source; the site vendors a tagged release into its own `tools/` at build time, as it does for `jonathanpay/coriolis-tools`.
 
-**Status: planning.** The repository holds the spec (`_notes/br-tools-prd.md`) and the private-data guard. No tool is built yet.
+**Status: v1 built.** All four tools and the data page are in. The repository also holds the spec (`_notes/br-tools-prd.md`) and the private-data guard.
 
-## The tools (planned for v1)
+## The tools
 
 | Path | What it does |
 |---|---|
 | `tools/br-sheets/` | Sheets. Editable, printable character, NPC and spinner sheets. |
-| `tools/br-case/` | Case File board. Clues, suspects and locations linked on a board, with a shift clock counting down the case. |
-| `tools/br-vk/` | Voight-Kampff runner. Steps a test through its questions and tracks the readings. |
-| `tools/br-screen/` | Table screen. Dice tray with push, Chinyen ledger and a street generator. |
-| `tools/br-data/` | Not a tool: the page explaining the data file, with an empty template to fill in from your own book. |
+| `tools/br-case/` | Case File board. Clues, suspects and locations linked on a board, with a Shift clock, and Heat and Cover for Replicant Rebellion. |
+| `tools/br-vk/` | Voight-Kampff and Baseline runner. Both tests, the escalation track, and a record of each. |
+| `tools/br-screen/` | Table screen. Dice tray with push, Chinyen ledger, Heat tracker and generators. |
+| `tools/br-data/` | Not a tool: the page explaining the data files, with one empty template to fill in from your own books. |
 
 ### Shared
 
@@ -43,4 +43,4 @@ Commit, tag, push the tag, then bump `BLADE_RUNNER_TOOLS_REF` in the site's `dep
     git tag -a v1.0.0 -m "What changed"
     git push origin v1.0.0
 
-This repository is private until the first release. The site's workflow can read it with `github.token` only once it is public; until then, set a read-only PAT in the `BLADE_RUNNER_TOOLS_TOKEN` secret.
+This repository is public, so the site's workflow reads it with `github.token`; no secret is needed.

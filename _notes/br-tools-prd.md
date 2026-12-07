@@ -142,3 +142,5 @@ Source: the user's transcription of the core rulebook, chapters 01 to 09. Refere
 -------------------------
 
 M0b campaign store. M0c dice. M1 Sheets. M2 Case File. M3 VK. M4 Table screen. M5 `tools/br-data/` page and empty `br-data-template.json`, tag `v1.0.0`, and the site hookup in `jonathanpay.github.io`: `scripts/vendor-br-tools.sh`, `BLADE_RUNNER_TOOLS_REF` and a vendor step in `deploy.yml`, `.gitignore` entries, cards in the Tabletop Tools section of `tools/index.html`. One PR per milestone.
+
+Status: M0b to M4 are built and merged. M5, part one: `tools/br-data/` explains the four data formats and carries `br-data-template.json`, a single file with one blank section per format (the guard checks every string in it is empty apart from format names, dice, chain ids and the page's own Cover Status names). Not in v1: the core main-NPC generator and per-sector location tables, a Voight-Kampff private pack, and the Case File reading Heat from the Table Screen.

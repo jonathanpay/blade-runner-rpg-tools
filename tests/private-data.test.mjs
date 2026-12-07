@@ -31,28 +31,27 @@ const isExempt = f => {
  * table ids, dice and roll ranges, which belong on the page, and no words. It has
  * to declare a real format so the tools accept it, so it cannot simply be refused
  * for that — but it is checked rather than trusted. Being named a template is not
- * enough; every row must be blank.
- *
- * The exception is a table whose text is the page's own arithmetic rather than
- * anything printed. Each allowed table names the shape its rows must match, so
- * prose cannot hide in one. None are allowed yet.
+ * enough; every string in it must be blank, apart from the page's own machinery.
  */
-const TEMPLATE_MACHINERY = {};
-
 const isTemplate = f => f.split('/').pop().endsWith('-template.json');
 
-/* Returns the rows that carry text they should not. */
+/* Machinery a template may carry as text: the format string, the dice a table uses, the
+ * ids a row chains to, and the Cover Status names the page itself defines. Anything else
+ * that holds a string must be empty, wherever it sits in the file, so a combined template
+ * with a section per tool cannot hide words in one. */
+const MACHINERY_KEYS = new Set(['format', 'dice', 'then', 'status']);
+
+/* Returns the places that carry text they should not. */
 function templateLeaks(parsed) {
   const leaks = [];
-  for (const [id, table] of Object.entries(parsed.tables || {})) {
-    const allowed = TEMPLATE_MACHINERY[id];
-    for (const [i, row] of (table.rows || []).entries()) {
-      const text = ['n', 'd'].map(k => (typeof row[k] === 'string' ? row[k].trim() : '')).filter(Boolean);
-      if (!text.length) continue;
-      if (allowed && allowed(row)) continue;
-      leaks.push(`${id} row ${i + 1}: ${JSON.stringify(text.join(' / ')).slice(0, 70)}`);
-    }
-  }
+  const walk = (x, path) => {
+    if (typeof x === 'string') {
+      const key = path[path.length - 1];
+      if (x.trim() && !MACHINERY_KEYS.has(key)) leaks.push(`${path.join('.')}: ${JSON.stringify(x).slice(0, 70)}`);
+    } else if (Array.isArray(x)) x.forEach((v, i) => walk(v, [...path, i]));
+    else if (x && typeof x === 'object') for (const [k, v] of Object.entries(x)) walk(v, [...path, k]);
+  };
+  walk(parsed, []);
   return leaks;
 }
 
@@ -98,13 +97,13 @@ test('no tracked file declares a book-derived data format', () => {
 
 test('every committed template is actually blank', () => {
   const templates = ['tools', 'tests'].flatMap(d => trackedJson(d)).filter(isTemplate);
-  if (!templates.length) return; // br-data/ lands in M5; until then there is nothing to check
+  assert.ok(templates.length, 'expected tools/br-data/br-data-template.json; has it been renamed or removed?');
   for (const f of templates) {
     const parsed = JSON.parse(readFileSync(join(root, f), 'utf8'));
     const leaks = templateLeaks(parsed);
     assert.deepEqual(leaks, [],
-      `${f} is meant to be an empty skeleton, but these rows carry text. Blank them, or add the table to `
-      + `TEMPLATE_MACHINERY if the text really is the page's own arithmetic:\n  ${leaks.join('\n  ')}`);
+      `${f} is meant to be an empty skeleton, but these rows carry text. Blank them, or add the key to `
+      + `MACHINERY_KEYS if the text really is the page's own arithmetic:\n  ${leaks.join('\n  ')}`);
   }
 });
 
@@ -128,6 +127,18 @@ test('the sample packs say they are invented', () => {
       if (!isExempt(f)) continue;
       const text = readFileSync(join(root, f), 'utf8');
       assert.match(text, /invented|sample|example|placeholder/i, `${f}: a sample should say in the file that it is made up`);
+    }
+  }
+});
+
+test('every tool page loads only shared scripts that exist', () => {
+  const dirs = readdirSync(join(root, 'tools')).filter(d => statSync(join(root, 'tools', d)).isDirectory());
+  assert.ok(dirs.length >= 5);
+  for (const d of dirs) {
+    const html = readFileSync(join(root, 'tools', d, 'index.html'), 'utf8');
+    for (const m of html.matchAll(/<script[^>]+src="(\/tools\/[^"]+)"/g)) {
+      const f = m[1].replace(/^\/tools\//, '');
+      assert.ok(statSync(join(root, 'tools', f), { throwIfNoEntry: false }), `tools/${d}/index.html loads ${m[1]}, which is not in the repository`);
     }
   }
 });
