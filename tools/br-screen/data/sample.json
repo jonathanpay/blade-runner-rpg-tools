@@ -1,0 +1,9 @@
+{
+  "format": "br-screen-data/1",
+  "name": "Sample data (invented placeholder words)",
+  "tables": {
+    "sample.theme": { "title": "Sample theme", "group": "Sample", "dice": "D6", "rows": [{ "lo": 1, "hi": 3, "n": "Sample theme one", "then": "sample.detail" }, { "lo": 4, "hi": 5, "n": "Sample theme two" }, { "lo": 6, "hi": 6, "n": "Roll twice", "again": 2 }] },
+    "sample.detail": { "title": "Sample detail", "group": "Sample", "dice": "D6", "rows": [{ "lo": 1, "hi": 6, "n": "Sample detail" }] }
+  },
+  "reference": [{ "title": "Sample note", "text": "Sample text." }]
+}

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Blade Runner RPG — Table Screen</title>
+<meta name="description" content="A table screen for the Blade Runner RPG: a dice tray with pushing, a Chinyen ledger, a Heat meter, and Case, Operation, Downtime and Cover generators from your own data file.">
+<link rel="icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600&family=Open+Sans:wght@400;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="screen.css">
+<script src="/tools/br-campaign.js"></script>
+<script src="/tools/br-dice.js"></script>
+<script type="module" src="app.js"></script>
+</head><body>
+<div id="site-nav">
+  <a class="snav-brand" href="/">Jonathan Pay</a>
+  <nav class="snav-links" aria-label="Site">
+    <a href="/tools/">All Tools</a>
+    <a href="/tools/br-sheets/">Sheets</a>
+    <a href="/tools/br-case/">Case File</a>
+    <a href="/tools/br-vk/">Voight-Kampff</a>
+    <a href="/tools/br-screen/" aria-current="page">Table Screen</a>
+    <a href="https://jonathanpay.com/blog/">Blog</a>
+    <a href="https://jonathanpay.com/holistic-email-marketing/">HEM</a>
+    <a href="https://holisticemailacademy.com">HEA</a>
+  </nav>
+</div>
+<header class="top"><div><div class="issued">Game Runner · table</div><h1>Table Screen</h1><p class="sub">Dice, pushes, Chinyen, Heat and generators in one place.</p></div>
+<label class="field theme-pick"><span>Look</span><select id="theme" aria-label="Colour theme"><option value="amber">Amber</option><option value="cyan">Cyan</option></select></label></header>
+<div class="view"><aside class="side">
+<section class="card"><h2>Screen</h2><p class="status" id="save-status" role="status"></p><div class="row actions"><button class="mini" id="export">Back up</button><button class="mini" id="restore">Restore</button></div><p class="note" id="campaign-note">Characters shared by Sheets can have a Chinyen ledger here. Everything stays in this browser.</p></section>
+<section class="card"><h2>Data file</h2><p class="small" id="data-status"></p><div class="row actions"><button class="btn" id="import-data">Import data</button><button class="btn quiet" id="clear-data">Remove</button></div><details><summary>About the data file</summary><div class="stack actions"><button class="btn quiet" id="template">Download template</button></div><p class="note">Your own generator tables and notes, copied from your books into a JSON file in format br-screen-data/1. Rows give a dice range and text; a row can send the roll on to another table. It stays in this browser and the tool works without it.</p></details></section>
+<section class="card" id="heat-card"><h2>Heat</h2><div class="heat-meter" id="heat" role="group" aria-label="Heat"></div><button class="mini" id="heat-fall">A Shift passes (Heat falls one)</button><p class="note">For Replicant Rebellion operations. The Case File keeps Heat per case; this is a quick tracker for the table.</p></section>
+</aside><main class="main" aria-label="Table screen"><div class="screen-grid">
+<section class="card wide tray-card"><h2>Dice tray</h2><div id="tray"></div></section>
+<section class="card"><h2>Generators</h2><div id="gen"></div><h3>Pinned</h3><div id="pins"></div></section>
+<section class="card"><h2>Chinyen</h2><div id="ledger"></div></section>
+<section class="card"><h2>Quick reference</h2><div id="ref"></div></section>
+<section class="card"><h2>Roll log</h2><ol id="log"></ol><button class="mini" id="clear-log">Clear log</button></section>
+</div></main></div>
+<footer class="notice"><p>An unofficial fan tool for the <i>Blade Runner</i> roleplaying game. Not affiliated with or endorsed by Free League Publishing or the rights holders. The page holds layout and arithmetic only; any book lists are your own imported file. Your entries stay in your browser.</p></footer>
+<input type="file" id="file" accept=".json,application/json" hidden>
+<script>
+(function(){var s=document.getElementById('theme');try{var t=localStorage.getItem('br-theme');if(t==='cyan'||t==='amber'){document.documentElement.dataset.theme=t;s.value=t}}catch(e){}
+s.addEventListener('change',function(){document.documentElement.dataset.theme=s.value;try{localStorage.setItem('br-theme',s.value)}catch(e){}})})();
+</script>
+</body></html>
