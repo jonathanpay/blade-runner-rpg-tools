@@ -99,7 +99,7 @@ Source: the user's transcription of the core rulebook, chapters 01 to 09. Refere
 | 8.2 | D3 | 01 Rolling Dice | Roll D6, halve, round up. |
 | 8.3 | Health | 02 Health and Resolve | ceil((Strength die size + Agility die size) / 4). Replicant: +2. |
 | 8.3 | Resolve | 02 Health and Resolve | ceil((Intelligence die size + Empathy die size) / 4). Replicant: -2. |
-| 8.3 | **Conflict** | 04 Damage and Health; Stress and Resolve | Chapter 04 of the transcription says Health equals the Strength score and Resolve equals the Empathy score, and describes a different stress roll and Broken effects. It contradicts chapter 02. The tools use chapter 02 and the user should check chapter 04 against the printed book. |
+| 8.3 | Decided | 04; user, 2026-12-07 | Chapter 04 of the transcription disagrees with chapter 02 (it equates Health and Resolve with a single attribute). The user decided: **use chapter 02.** Replicant Rebellion ch. 02 gives the same formula. |
 | 8.3 | Attribute range | 02 Attributes | A to D, starting at C in all four. Key attribute must end at B or higher. Dropping one C to D buys one extra increase. Replicants get one extra increase, which must go on Strength or Agility. |
 | 8.3 | Skills | 02 Skills | Start at D. Key skills (3 per archetype) must end at C or higher. |
 | 8.3 | Downtime | 02 Downtime; 09 | One Shift of Downtime is needed after three Shifts of investigation, or stress starts. Downtime heals damage and stress. A Case File allows about 2 to 4 Downtime Shifts. Downtime event table is a D8. |
@@ -110,12 +110,21 @@ Source: the user's transcription of the core rulebook, chapters 01 to 09. Refere
 | 8.5 | Chinyen | 02 Chinyen Points | Starting Chinyen is the archetype's die plus the years-band modifier. Big purchases cost Chinyen Points plus a Connections roll. |
 | 8.6 | Time | 01; 09 Tracking Time | Four Shifts a day (Morning, Day, Evening, Night). Each PC visits one Location per Shift. |
 | 8.6 | Countdown | 09 The Countdown | About 5 events per Case File, each tied to a Shift. The pace is adjusted for group size. The GM may move them. |
-| 8.7 | Voight-Kampff | 08 Voight-Kampff Machine | An opposed roll over one Shift: Blade Runner rolls Insight, the subject rolls Manipulation with disadvantage. A win identifies the subject; a tie or a loss is inconclusive and the test is repeated. **The transcription says Nexus-9 models cannot be told this way and need a Baseline Test.** |
-| 8.7 | Baseline Test | 08 Baseline Test; 02 | Insight roll. Pass: no action. First failure: warning. Second: Recalibration (all stress healed, max Resolve -1). Third: flagged for retirement. A pass after a first or second failure resets the track. A failure gives the Replicant player a Humanity Point. Required at 0 Promotion Points or when the Case File says so. Takes one Shift. |
+| 8.7 | Voight-Kampff mode | 08 Voight-Kampff Machine | An opposed roll over one Shift: Blade Runner rolls Insight, the subject rolls Manipulation with disadvantage. A win identifies the subject; a tie or a loss is inconclusive and the test is repeated. The core text says Nexus-9 models need a Baseline Test instead. |
+| 8.7 | Baseline mode | 08 Baseline Test; 02 | Insight roll. Pass: no action. First failure: warning. Second: Recalibration (all stress healed, max Resolve -1). Third: flagged for retirement. A pass after a first or second failure resets the track. A failure gives the Replicant player a Humanity Point. Required at 0 Promotion Points or when the Case File says so. Takes one Shift. |
 | 8.8 | Generators | 01 to 09 | Table ids and dice are settled when the sheets and screen tools are specified. The ones seen: archetype (D12), years (D12), Downtime event (D8), specialty and appearance and name per archetype (D3). Word lists go in the private pack. |
-| 8.9 | **Open** | 00 vs 02 | Contents page says eight archetypes plus a Replicant track; chapter 02 has seven, with the Doxie reserved for Replicants. Treat as seven. |
+| 8.9 | Archetype count | 00 vs 02 | Contents page says eight (with a Replicant track); chapter 02 has seven, the Doxie reserved for Replicants. Seven. Replicant Rebellion adds its own six (8.10). |
+| 8.10 | Rebellion origin | Replicant Rebellion 02 Human or Replicant | D6: 1-2 Human, 3-4 N-8, 5-6 N-9. Attribute increases +2 / +4 / +5; skill increases +12 / +10 / +8; specialties 2 / 1 / 0; Chinyen +1 / -2 / -1. N-8 and N-9 put at least one attribute increase in Strength or Agility. No years-on-the-force band. |
+| 8.10 | Rebellion Health/Resolve | RR 02 Health and Resolve | Same formula as 8.3. Bonus: N-9 +2 Health and -2 Resolve; N-8 +1 and -1; Human none. |
+| 8.10 | Rebellion archetypes | RR 02 Archetypes | Six, one D10 table per origin class. Doctor is human only and Siren replicant only. Each has one key attribute, three key skills and a Chinyen die (D6, D8, D10 or D12). Words in the private pack. |
+| 8.10 | Rebel and Cover Points | RR 02 | Replace Promotion and Humanity. Rebel Points buy skill increases at 5 / 10 / 15, Downtime only; attributes cannot rise. Cover Points buy a specialty at 5 and a Shift of training. A Cover Point is lost when cover is degraded or the handler is called during an Operation. |
+| 8.10 | Cover Status | RR 03 Cover Status | Five states in order: Secure, Marked, Flagged, Compromised, Redacted. Start Secure. One Shift a day to maintain, or it drops one step. Improve one step by laying low a full day (four Shifts), by key relationship (Manipulation roll), or by handler (a Cover Point). Compromised means Off-Grid. |
+| 8.10 | Heat | RR 03 Heat | Scale 1 to 6, visible to all. Falls one step per Shift unless something raises it; never above 6. Increases from a crime table, +0 to +4 in five bands. Level effects and the crime list are in the private pack. |
+| 8.10 | Rebellion generators | RR 04 | Activation Scenes D10, Operation Events D6, Downtime Events D10 (home and street columns), Cover Events D8, Operation Theme D6. Not yet read. |
 
-Questions for the user are listed in the PR description.
+**Decision: VK and Baseline are one tool, two modes.** The user treats them as the same family of test; the books describe two procedures (core ch. 08, and the adventures list "subjected to a Voight-Kampff test" apart from "failed a Baseline Test"). `br-vk` has a VK mode and a Baseline mode and saves either as a `vk-test` entity with a `mode` field.
+
+**Decision: ruleset switch.** Every character and case carries `ruleset`: `core` or `rebellion`. See 8.10.
 
 9. Milestones and release
 -------------------------
