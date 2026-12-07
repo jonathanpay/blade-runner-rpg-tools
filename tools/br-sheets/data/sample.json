@@ -1,0 +1,18 @@
+{
+  "format": "br-sheets-tables/1",
+  "name": "Sample tables (invented placeholder words)",
+  "tables": {
+    "archetype.core.human": { "dice": "D12", "rows": [{ "lo": 1, "hi": 6, "n": "Sample Alpha" }, { "lo": 7, "hi": 12, "n": "Sample Beta" }] },
+    "archetype.core.replicant": { "dice": "D12", "rows": [{ "lo": 1, "hi": 12, "n": "Sample Beta" }] }
+  },
+  "archetypes": {
+    "core": {
+      "Sample Alpha": { "keyAttribute": "Strength", "keySkills": ["Force", "Stamina"], "chinyenDie": "D6",
+        "tables": { "specialty": [{ "lo": 1, "hi": 2, "n": "Sample specialty" }], "appearance": [{ "lo": 1, "hi": 2, "n": "Sample look" }], "name": [{ "lo": 1, "hi": 2, "n": "Sample Name" }] } }
+    },
+    "rebellion": {
+      "Sample Gamma": { "keyAttribute": "Empathy", "keySkills": ["Manipulation"], "chinyenDie": "D8", "coverTypes": ["Sample cover"],
+        "tables": { "name": [{ "lo": 1, "hi": 1, "n": "Sample Name" }], "gear": [{ "lo": 1, "hi": 1, "n": "Sample gear" }] } }
+    }
+  }
+}

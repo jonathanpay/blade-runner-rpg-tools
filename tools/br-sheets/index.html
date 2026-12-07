@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Blade Runner RPG — Sheets</title>
+<meta name="description" content="Editable Blade Runner character, NPC and spinner sheets for the Blade Runner RPG, core and Replicant Rebellion. Save locally, load your own tables and print.">
+<link rel="icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600&family=Open+Sans:wght@400;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="sheets.css">
+<script src="/tools/br-campaign.js"></script>
+<script src="/tools/br-dice.js"></script>
+<script type="module" src="app.js"></script>
+</head><body>
+<div id="site-nav">
+  <a class="snav-brand" href="/">Jonathan Pay</a>
+  <nav class="snav-links" aria-label="Site">
+    <a href="/tools/">All Tools</a>
+    <a href="/tools/br-sheets/" aria-current="page">Sheets</a>
+    <a href="https://jonathanpay.com/blog/">Blog</a>
+    <a href="https://jonathanpay.com/holistic-email-marketing/">HEM</a>
+    <a href="https://holisticemailacademy.com">HEA</a>
+  </nav>
+</div>
+<header class="top"><div><div class="issued">Case file · personnel</div><h1>Blade Runner Sheets</h1><p class="sub">Blade Runners, NPCs and spinners. Core rules and Replicant Rebellion.</p></div>
+<label class="field theme-pick"><span>Look</span><select id="theme" aria-label="Colour theme"><option value="amber">Amber</option><option value="cyan">Cyan</option></select></label></header>
+<nav class="tabs sheet-tabs" aria-label="Sheet types" id="types"></nav>
+<div class="view"><aside class="side">
+<section class="card"><h2>Archive</h2><label class="field"><span>Saved sheets</span><select id="library" aria-label="Saved sheets"></select></label><div class="row actions"><button class="btn primary" id="new">New sheet</button><button class="btn quiet" id="duplicate">Duplicate</button></div><div class="row actions"><button class="mini" id="export">Export sheet</button><button class="mini" id="backup">Back up archive</button><button class="mini" id="restore">Import sheets</button><button class="mini" id="delete">Delete sheet</button></div><p class="note">Edits are kept in this browser. Back up the archive to keep them safe or carry them to another device.</p><p class="status" id="save-status" role="status"></p></section>
+<section class="card"><h2>At the table</h2><button class="btn primary" id="print">Print / Save PDF</button><p class="note">Prints the open sheet on A4 portrait, black on white. Use your browser’s print dialog to save a PDF.</p></section>
+<section class="card" id="campaign"><h2>The campaign</h2><p class="small" id="campaign-status">Working out what is shared…</p><label class="field"><span>In the campaign</span><select id="campaign-pick" aria-label="Entities in the campaign"></select></label><div class="row actions"><button class="btn primary" id="campaign-share">Share this sheet</button><button class="btn quiet" id="campaign-import">Import</button></div><div class="row actions"><button class="mini" id="campaign-unlink">Unlink</button><button class="mini" id="campaign-backup">Back up campaign</button></div><p class="note">Characters, NPCs and spinners shared here go into the Blade Runner campaign that the other Blade Runner tools read. Everything stays in this browser.</p></section>
+<section class="card" id="tables"><h2>Tables file</h2><p class="small" id="data-status"></p><div class="row actions"><button class="btn" id="import-tables">Import tables</button><button class="btn quiet" id="clear-tables">Remove</button></div><details><summary>About the tables file</summary><div class="stack actions"><button class="btn quiet" id="template">Download template</button><a href="README.md">Data format and publishing guide</a></div><p class="note">Your own archetype lists, copied from your books into a JSON file in format br-sheets-tables/1. It stays in this browser, is never sent anywhere, and the sheets work fully without it.</p></details></section>
+</aside><main id="editor" class="main" aria-label="Sheet editor"></main></div>
+<footer class="notice"><p>An unofficial fan tool for the <i>Blade Runner</i> roleplaying game. Not affiliated with or endorsed by Free League Publishing or the rights holders. The page holds layout and arithmetic only; any book lists are your own imported file. Your entries and imports stay in your browser.</p></footer>
+<input type="file" id="file" accept=".json,application/json" hidden>
+<dialog id="confirm"><form method="dialog"><h2>Delete this sheet?</h2><p>This removes the open sheet from this browser. Export it first if you want to keep a copy.</p><div class="row"><button class="btn quiet" value="cancel">Keep sheet</button><button class="btn" value="delete">Delete sheet</button></div></form></dialog>
+<script>
+(function(){var s=document.getElementById('theme');try{var t=localStorage.getItem('br-theme');if(t==='cyan'||t==='amber'){document.documentElement.dataset.theme=t;s.value=t}}catch(e){}
+s.addEventListener('change',function(){document.documentElement.dataset.theme=s.value;try{localStorage.setItem('br-theme',s.value)}catch(e){}})})();
+</script>
+</body></html>
