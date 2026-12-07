@@ -1,0 +1,6 @@
+{
+  "format": "br-vk-data/1",
+  "name": "Sample data (invented placeholder words)",
+  "questions": ["Sample question one.", "Sample question two."],
+  "outcomes": { "identified": "Sample wording.", "inconclusive": "Sample wording.", "pass": "Sample wording.", "warning": "Sample wording.", "recalibration": "Sample wording.", "flagged": "Sample wording." }
+}
