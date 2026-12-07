@@ -1,0 +1,10 @@
+{
+  "format": "br-case-data/1",
+  "name": "Sample data (invented placeholder words)",
+  "heat": [
+    { "level": 1, "activity": "Sample calm.", "effect": "Sample: no effect." },
+    { "level": 2, "activity": "Sample watchful.", "effect": "Sample: a penalty applies." }
+  ],
+  "heatIncrease": [{ "increase": "+1", "crimes": "Sample crime" }],
+  "coverStatus": [{ "status": "Secure", "description": "Sample description." }]
+}
