@@ -5,7 +5,7 @@ Started 2026-12-07. Sections 1–7 are the plan. **Section 8 is empty and must b
 
 Readers:
 
-1. The rules session reads the book and settles section 8, and writes the private data files in section 6.
+1. The rules session reads the book and settles section 8, and writes the private data files in section 6a.
 2. The build session builds the tools from this document once section 8 is filled in.
 
 This file is in a repository that will be public. It carries no rulebook text, no table contents and no effect wording. It names rules by section or page number and gives numbers and structure only. Keep it that way when you edit it.
