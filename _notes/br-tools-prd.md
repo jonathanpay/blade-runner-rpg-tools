@@ -27,6 +27,16 @@ Carried over from the Coriolis tools.
 - Everything saves in the browser, with JSON export and import for backups. Nothing leaves the browser.
 - Unofficial. Each README and page footer carries a not-affiliated notice. No publisher or film logos, stills or trade dress.
 
+2a. Look
+--------
+
+Decided 2026-12-07 from page spreads the user supplied (not stored in the repo). Two themes on the existing theme switch, both light-on-dark:
+
+- **Amber:** tan and orange accents on near-black. Default.
+- **Cyan:** blue accents on near-black.
+
+Keep from the spreads: dark ground, thin ruled panels with a small tracked-caps label, tables as ruled rows with the die in the first column, a narrow top strip for navigation. Do not copy: the illustrations, logos, film imagery, the publisher's type or exact colours, or page furniture such as the chapter tab strip. Fonts come from Google Fonts and are chosen to suit, not to match. Print stays black on white (A4), as in the Coriolis sheets.
+
 3. Scope
 --------
 
@@ -103,8 +113,10 @@ Source: the user's transcription of the core rulebook, chapters 01 to 09. Refere
 | 8.3 | Attribute range | 02 Attributes | A to D, starting at C in all four. Key attribute must end at B or higher. Dropping one C to D buys one extra increase. Replicants get one extra increase, which must go on Strength or Agility. |
 | 8.3 | Skills | 02 Skills | Start at D. Key skills (3 per archetype) must end at C or higher. |
 | 8.3 | Downtime | 02 Downtime; 09 | One Shift of Downtime is needed after three Shifts of investigation, or stress starts. Downtime heals damage and stress. A Case File allows about 2 to 4 Downtime Shifts. Downtime event table is a D8. |
+| 8.3 | Stress (printed p. 74) | 04 Stress and Resolve, from the page spread | Stress is suffered by pushing an Intelligence or Empathy roll (1 per 1 rolled; Replicants also when pushing Strength or Agility), by going over three Shifts without Downtime, and from stressful events with a Stress Factor of 1 to 3 (3+ for the most extreme). For an event: roll Insight (not an action); each success removes one point of the factor; a push risks more. Stress at or above Resolve means Broken by Stress: roll one die of the Empathy rating on the critical stress table for the character's kind (human or Replicant). **This replaces the transcription's chapter 04 stress rules.** The Stress Factor list and tables go in the private pack. |
+| 8.3 | Downtime events (printed p. 77) | 09 Downtime | D8, two columns (home, street). 1-2 nothing; 3 to 8 are events. Confirms 8.3. |
 | 8.4 | Years on the force | 02 Years on the Force | D12 table, four bands. Rookie (1-2): +4 attribute increases, +8 skill increases, 0 specialties, Promotion D3, Chinyen -1. Seasoned (3-6): +3, +10, 1, D6, 0. Veteran (7-10): +2, +12, 2, D8, +1. Old-Timer (11-12): +1, +14, 3, D10, +2. Replicants are always Rookies, with one less starting Promotion and Chinyen, minimum 0. |
-| 8.4 | Promotion | 02 Promotion Points | Starting amount from the band. Five or more in one session earns a distinction. A specialty costs 5. May swap one Promotion for one Chinyen per Case File with a Connections roll. Losing one on misconduct needs a Connections roll to avoid disciplinary action. |
+| 8.4 | Promotion | 02 Promotion Points | Starting amount from the band. Three or more in one session earns a distinction (the printed page; the transcription said five). A specialty costs 5. May swap one Promotion for one Chinyen per Case File with a Connections roll. Losing one on misconduct needs a Connections roll to avoid disciplinary action. |
 | 8.4 | Humanity | 02 Humanity Points | Awarded for using or touching the key memory, touching the key relationship, or (Replicants) failing a Baseline Test. Skill increase cost: D to C 5, C to B 10, B to A 15. One step at a time, in a Downtime Shift. Attributes cannot be raised. |
 | 8.5 | Archetypes | 02 Archetypes | Seven. Each has one key attribute, three key skills and a Chinyen die (D6, D8, D10 or D12). Human/Replicant archetype D12 table. Details in the private pack. |
 | 8.5 | Chinyen | 02 Chinyen Points | Starting Chinyen is the archetype's die plus the years-band modifier. Big purchases cost Chinyen Points plus a Connections roll. |
