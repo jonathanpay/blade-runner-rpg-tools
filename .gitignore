@@ -1,0 +1,7 @@
+.DS_Store
+
+# Private rulebook data files (book text): never commit these.
+# They live in the private jonathanpay/blade-runner-rpg repository, under
+# "Tools Data", and are imported on each tool's Data tab at run time.
+*.private.json
+/private/
