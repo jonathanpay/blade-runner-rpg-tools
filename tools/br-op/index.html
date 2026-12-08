@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Blade Runner RPG — Operation Companion</title>
+<meta name="description" content="A companion for Replicant Rebellion operations in the Blade Runner RPG: roll the set-up, then run it Shift by Shift with Heat, Cover and event rolls.">
+<link rel="icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600&family=Open+Sans:wght@400;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="op.css">
+<script src="/tools/br-campaign.js"></script>
+<script type="module" src="app.js"></script>
+</head><body>
+<div id="site-nav">
+  <a class="snav-brand" href="/">Jonathan Pay</a>
+  <nav class="snav-links" aria-label="Site">
+    <a href="/tools/">All Tools</a>
+    <a href="/tools/br-sheets/">Sheets</a>
+    <a href="/tools/br-case/">Case File</a>
+    <a href="/tools/br-vk/">Voight-Kampff</a>
+    <a href="/tools/br-screen/">Table Screen</a>
+    <a href="/tools/br-op/" aria-current="page">Operations</a>
+    <a href="/tools/br-data/">Data</a>
+    <a href="https://jonathanpay.com/blog/">Blog</a>
+    <a href="https://jonathanpay.com/holistic-email-marketing/">HEM</a>
+    <a href="https://holisticemailacademy.com">HEA</a>
+  </nav>
+</div>
+<header class="top"><div><div class="issued">Replicant Rebellion · Game Runner</div><h1>Operations</h1><p class="sub">Roll the set-up, then run it Shift by Shift: Heat, Cover and events.</p></div>
+<label class="field theme-pick"><span>Look</span><select id="theme" aria-label="Colour theme"><option value="amber">Amber</option><option value="cyan">Cyan</option></select></label></header>
+<div class="view"><aside class="side">
+<section class="card"><h2>Operation</h2><label class="field"><span>Open</span><select id="ops" aria-label="Operation"></select></label><div class="row actions"><button class="mini" id="new">New</button><button class="mini" id="delete">Delete</button><button class="mini" id="export">Back up</button><button class="mini" id="restore">Restore</button></div><p class="status" id="save-status" role="status"></p></section>
+<section class="card" id="campaign"><h2>Campaign</h2><p class="small" id="campaign-status"></p><div class="row actions"><button class="btn" id="share">Share with the campaign</button></div><p class="note">Sharing lists the operation with its Heat and Cover in the Case File and the other tools. Stays in this browser.</p></section>
+<section class="card"><h2>Words</h2><p class="small" id="data-status"></p><p class="note">Table text comes from the data files you imported in the Table Screen and the Case File. Without them, the tool rolls the dice and tells you which table to read in your book.</p></section>
+</aside><main class="main" aria-label="Operation"><div class="op-grid">
+<section class="card wide"><h2>Set-up</h2><label class="field"><span>Name</span><input type="text" id="name" maxlength="200" aria-label="Operation name"></label><div class="btn-row"><button class="btn primary" id="roll-all">Roll the set-up</button><button class="btn" id="roll-theme">Reroll theme and hooks</button><button class="btn" id="roll-act">Reroll activation</button></div><div id="setup"></div></section>
+<section class="card"><h2>Run</h2><div id="run"></div></section>
+<section class="card"><h2>Crew and Cover</h2><div id="crew"></div></section>
+<section class="card"><h2>Log</h2><ol id="log"></ol></section>
+<section class="card"><h2>Notes and summary</h2><label class="field"><span>Notes</span><textarea id="notes" aria-label="Notes"></textarea></label><div class="btn-row"><button class="mini" id="copy">Copy summary</button></div><textarea id="summary" readonly aria-label="Summary"></textarea></section>
+</div></main></div>
+<footer class="notice"><p>An unofficial fan tool for the <i>Blade Runner</i> roleplaying game. Not affiliated with or endorsed by Free League Publishing or the rights holders. The page holds layout and arithmetic only; any book lists are your own imported files. Your entries stay in your browser.</p></footer>
+<input type="file" id="file" accept=".json,application/json" hidden>
+<script>
+(function(){var s=document.getElementById('theme');try{var t=localStorage.getItem('br-theme');if(t==='cyan'||t==='amber'){document.documentElement.dataset.theme=t;s.value=t}}catch(e){}
+s.addEventListener('change',function(){document.documentElement.dataset.theme=s.value;try{localStorage.setItem('br-theme',s.value)}catch(e){}})})();
+</script>
+</body></html>

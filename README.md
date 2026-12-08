@@ -14,6 +14,7 @@ Published at https://jonathanpay.com/tools/ under the Tabletop Tools heading. Th
 | `tools/br-case/` | Case File board. Clues, suspects and locations linked on a board, with a Shift clock, and Heat and Cover for Replicant Rebellion. |
 | `tools/br-vk/` | Voight-Kampff and Baseline runner. Both tests, the escalation track, and a record of each. |
 | `tools/br-screen/` | Table screen. Dice tray with push, Chinyen ledger, Heat tracker and generators. |
+| `tools/br-op/` | Operations. Roll a Replicant Rebellion operation, then run it Shift by Shift with Heat, Cover and events. |
 | `tools/br-data/` | Not a tool: the page explaining the data files, with one empty template to fill in from your own books. |
 
 ### Shared
