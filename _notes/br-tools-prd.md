@@ -70,6 +70,8 @@ Cards (clue, suspect, location, lead, evidence), typed links, drag to arrange, S
 
 7.2 `tools/br-screen/`. Dice tray with history and push, Chinyen ledger per character, street and district generator (rolls and table ids on the page, words in the pack), reference panel filled only from the pack.
 
+7.2a `tools/br-op/`. Replicant Rebellion operation companion: roll the theme (8.10), a hook per theme and the activation, then run the operation with the shift clock, Heat, Operation, Cover and Downtime event rolls, and per-character Cover Status written back to the sheet. Built on the `br-case` model; words from the table screen and case data files, none of its own.
+
 7.3 Not decided: where the Year Zero Engine's shared dice behaviour ends and this game's begins. Settle in 8.1.
 
 6a. Private data files
@@ -132,7 +134,11 @@ Source: the user's transcription of the core rulebook, chapters 01 to 09. Refere
 | 8.10 | Rebel and Cover Points | RR 02 | Replace Promotion and Humanity. Rebel Points buy skill increases at 5 / 10 / 15, Downtime only; attributes cannot rise. Cover Points buy a specialty at 5 and a Shift of training. A Cover Point is lost when cover is degraded or the handler is called during an Operation. |
 | 8.10 | Cover Status | RR 03 Cover Status | Five states in order: Secure, Marked, Flagged, Compromised, Redacted. Start Secure. One Shift a day to maintain, or it drops one step. Improve one step by laying low a full day (four Shifts), by key relationship (Manipulation roll), or by handler (a Cover Point). Compromised means Off-Grid. |
 | 8.10 | Heat | RR 03 Heat | Scale 1 to 6, visible to all. Falls one step per Shift unless something raises it; never above 6. Increases from a crime table, +0 to +4 in five bands. Level effects and the crime list are in the private pack. |
-| 8.10 | Rebellion generators | RR 04 | Activation Scenes D10, Operation Events D6, Downtime Events D10 (home and street columns), Cover Events D8, Operation Theme D6. Not yet read. |
+| 8.10 | Rebellion generators | RR 04 | Activation Scenes D10, Operation Events D6, Downtime Events D10 (home and street columns), Cover Events D8, Operation Theme D6. Read for `br-op`: see the next four rows. |
+| 8.10 | Operation theme | RR 04 Creating Operations | D6: 1 to 4 pick one of four themes in order; 5 or 6 roll twice and combine. Each theme has its own D8 hook table. |
+| 8.10 | Activation | RR 04 Activation Scenes | D10 sets preparation time: 1-2 early (more time), 3-6 standard, 7-9 under pressure (limited), 10 emergency (none). |
+| 8.10 | Event effects | RR 04 Operation Events, Cover Events | Operation Event 6 raises Heat by 1. Cover Event 6 drops Cover Status one step. Other rows are words only. |
+| 8.10 | Downtime | RR 04 Downtime | Taken between Operations; D10 Downtime Events in a home and a street column. |
 
 **Decision: VK and Baseline are one tool, two modes.** The user treats them as the same family of test; the books describe two procedures (core ch. 08, and the adventures list "subjected to a Voight-Kampff test" apart from "failed a Baseline Test"). `br-vk` has a VK mode and a Baseline mode and saves either as a `vk-test` entity with a `mode` field.
 
@@ -143,4 +149,4 @@ Source: the user's transcription of the core rulebook, chapters 01 to 09. Refere
 
 M0b campaign store. M0c dice. M1 Sheets. M2 Case File. M3 VK. M4 Table screen. M5 `tools/br-data/` page and empty `br-data-template.json`, tag `v1.0.0`, and the site hookup in `jonathanpay.github.io`: `scripts/vendor-br-tools.sh`, `BLADE_RUNNER_TOOLS_REF` and a vendor step in `deploy.yml`, `.gitignore` entries, cards in the Tabletop Tools section of `tools/index.html`. One PR per milestone.
 
-Status: M0b to M4 are built and merged. M5, part one: `tools/br-data/` explains the four data formats and carries `br-data-template.json`, a single file with one blank section per format (the guard checks every string in it is empty apart from format names, dice, chain ids and the page's own Cover Status names). Not in v1: the core main-NPC generator and per-sector location tables, a Voight-Kampff private pack, and the Case File reading Heat from the Table Screen.
+Status: M0b to M4 are built and merged. M6 (`br-op`, the Operation companion) follows v1.0.0. M5, part one: `tools/br-data/` explains the four data formats and carries `br-data-template.json`, a single file with one blank section per format (the guard checks every string in it is empty apart from format names, dice, chain ids and the page's own Cover Status names). Not in v1: the core main-NPC generator and per-sector location tables, a Voight-Kampff private pack, and the Case File reading Heat from the Table Screen.
